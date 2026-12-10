@@ -432,11 +432,10 @@ def main():
     if st.session_state["draft_post"]:
         st.subheader("Review & Edit Draft")
 
-        edited_post = st.text_area(
+      edited_post = st.text_area(
             "Post Content (Unicode-formatted for LinkedIn)",
             value=st.session_state["draft_post"],
             height=320,
-            key="post_editor",
         )
         st.session_state["draft_post"] = edited_post
 
